@@ -51,7 +51,7 @@ Our engineers, researchers, and operators live cybersecurity every day. This is 
 
 | Service | What we do |
 |:---|:---|
-| 🤝 **[Technology Reseller & Alliances](https://cross-intel.com/services/technology-reseller)** | Authorized **Segura® PAM** partner — licensing, deployment, and 24x7 sustainment across LATAM, Brazil, EU, and Middle East. |
+| 🤝 **[Technology Reseller & Alliances](https://cross-intel.com/services/technology-reseller)** | Authorized **Segura® PAM and SCYTHE (AEV & BAS)** partner — licensing, deployment, and 24x7 sustainment across LATAM, Brazil, EU, and Middle East. |
 | 🧩 **[Product Development Strategy](https://cross-intel.com/services)** | From MVP validation to product acceleration for cybersecurity and tech firms — a founder-friendly, ship-fast model. |
 | 📈 **[Global Market Operations · GTM](https://cross-intel.com/services/global-market-operations)** | Commercial arm for EU, LATAM, US, and Middle East expansion — sales, channel, and demand gen. Operators, not advisors. |
 
